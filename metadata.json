@@ -1,0 +1,6 @@
+{
+  "name": "Skriptfaden",
+  "description": "Mobiler Timeline- und Skript-Editor für Buchprojekte: Interaktionen zwischen Personen, Orten und Objekten mit eigenen Verben planen und als JSON exportieren.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
